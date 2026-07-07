@@ -1,0 +1,14 @@
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\bin\Debug\net10.0\SecondWeekHomeTask.exe
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\bin\Debug\net10.0\SecondWeekHomeTask.deps.json
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\bin\Debug\net10.0\SecondWeekHomeTask.runtimeconfig.json
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\bin\Debug\net10.0\SecondWeekHomeTask.dll
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\bin\Debug\net10.0\SecondWeekHomeTask.pdb
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\obj\Debug\net10.0\SecondWeekHomeTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\obj\Debug\net10.0\SecondWeekHomeTask.AssemblyInfoInputs.cache
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\obj\Debug\net10.0\SecondWeekHomeTask.AssemblyInfo.cs
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\obj\Debug\net10.0\SecondWeekHomeTask.csproj.CoreCompileInputs.cache
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\obj\Debug\net10.0\SecondWeekHomeTask.dll
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\obj\Debug\net10.0\refint\SecondWeekHomeTask.dll
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\obj\Debug\net10.0\SecondWeekHomeTask.pdb
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\obj\Debug\net10.0\SecondWeekHomeTask.genruntimeconfig.cache
+C:\Users\Sharifov Hojiakbar\Desktop\SecondWeekHomeTask\obj\Debug\net10.0\ref\SecondWeekHomeTask.dll
